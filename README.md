@@ -46,6 +46,12 @@
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge" alt="Git" />
     </td>
   </tr>
+    <tr>
+    <td align="center" colspan="4">
+      <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f310.png" width="64" height="64" alt="" /><br /><br />
+      <img src="https://img.shields.io/badge/Networking-00897B?style=for-the-badge" alt="Networking" />
+    </td>
+  </tr>
 </table>
 
 ## 🌱 Currently learning
