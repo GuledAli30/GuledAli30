@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:2496ED&height=220&section=header&text=Guled%20Ali&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Aspiring%20DevOps%20Engineer&descSize=22&descAlignY=58" alt="Guled Ali, DevOps Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:2496ED&height=220&section=header&text=Guled%20Ali&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=%20DevOps%20Engineer&descSize=22&descAlignY=58" alt="Guled Ali, DevOps Engineer" />
 
 ### Hi there 👋 I'm building hands-on skills in cloud infrastructure, automation and CI/CD.
 
